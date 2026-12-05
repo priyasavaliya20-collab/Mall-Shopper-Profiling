@@ -14,24 +14,23 @@
     </filter>
     <style>
       text{font-family:Arial,Helvetica,sans-serif}
-      .heading{font-size:25px;font-weight:700;fill:#24282D}
-      .sub{font-size:14px;fill:#737980}
-      .label{font-size:13px;font-weight:700;fill:#454B52}
-      .body{font-size:12px;fill:#737980}
-      .orange{fill:#F07824}
+      .heading{font-size:23px;font-weight:700;fill:#24282D}
+      .sub{font-size:12px;fill:#737980}
+      .label{font-size:12px;font-weight:700;fill:#454B52}
+      .body{font-size:11px;fill:#737980}
       .float{animation:float 3s ease-in-out infinite}
       .float2{animation:float 3.6s ease-in-out infinite reverse}
       .pulse{transform-box:fill-box;transform-origin:center;animation:pulse 2s ease-in-out infinite}
       .spin{transform-box:fill-box;transform-origin:center;animation:spin 12s linear infinite}
       .spin2{transform-box:fill-box;transform-origin:center;animation:spin 9s linear infinite reverse}
-      .dash{stroke-dasharray:8 8;animation:dash 5s linear infinite}
+      .dash{stroke-dasharray:7 7;animation:dash 5s linear infinite}
       .grow{transform-box:fill-box;transform-origin:bottom;animation:grow 2s ease-in-out infinite alternate}
-      .dot{animation:blink 1.8s ease-in-out infinite}
-      @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
-      @keyframes pulse{0%,100%{transform:scale(1);opacity:.8}50%{transform:scale(1.08);opacity:1}}
+      .blink{animation:blink 1.8s ease-in-out infinite}
+      @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+      @keyframes pulse{0%,100%{transform:scale(1);opacity:.8}50%{transform:scale(1.1);opacity:1}}
       @keyframes spin{to{transform:rotate(360deg)}}
-      @keyframes dash{to{stroke-dashoffset:-80}}
-      @keyframes grow{from{transform:scaleY(.45)}to{transform:scaleY(1)}}
+      @keyframes dash{to{stroke-dashoffset:-70}}
+      @keyframes grow{from{transform:scaleY(.4)}to{transform:scaleY(1)}}
       @keyframes blink{0%,100%{opacity:.3}50%{opacity:1}}
     </style>
   </defs>
@@ -42,170 +41,162 @@
   <circle cx="1510" cy="430" r="130" fill="#F07824" opacity=".035"/>
   <circle cx="800" cy="250" r="180" fill="#F07824" opacity=".018"/>
 
-  <!-- Decorative particles -->
   <g fill="#F07824">
-    <circle cx="45" cy="360" r="4" class="dot"/>
-    <circle cx="155" cy="90" r="3" class="dot"/>
-    <circle cx="1480" cy="75" r="4" class="dot"/>
-    <circle cx="1540" cy="320" r="3" class="dot"/>
-    <circle cx="760" cy="45" r="3" class="dot"/>
+    <circle cx="45" cy="360" r="4" class="blink"/>
+    <circle cx="155" cy="90" r="3" class="blink"/>
+    <circle cx="1480" cy="75" r="4" class="blink"/>
+    <circle cx="1540" cy="320" r="3" class="blink"/>
   </g>
 
-  <!-- LEFT TITLE PANEL -->
+  <!-- LEFT TITLE -->
   <g>
     <rect x="35" y="48" width="315" height="404" rx="22" fill="#FFFFFF" filter="url(#shadow)"/>
     <rect x="35" y="48" width="8" height="404" rx="4" fill="url(#orange)"/>
 
-    <text x="65" y="105" font-size="15" font-weight="700" fill="#F07824">1</text>
+    <text x="65" y="105" font-size="15" font-weight="700" fill="#F07824">2</text>
     <rect x="65" y="120" width="55" height="4" rx="2" fill="#F07824"/>
 
-    <text x="65" y="175" class="heading">Business Problem</text>
-    <text x="65" y="207" class="heading">&amp; Dataset</text>
+    <text x="65" y="174" class="heading">Features Used:</text>
+    <text x="65" y="205" class="heading">2D vs Multi-</text>
+    <text x="65" y="235" class="heading">Dimensional</text>
 
-    <text x="65" y="252" class="sub">MALL SHOPPER</text>
-    <text x="65" y="275" font-size="21" font-weight="700" fill="#F07824">PROFILING</text>
+    <text x="65" y="278" font-size="14" font-weight="700" fill="#F07824">FEATURE SELECTION</text>
+    <line x1="65" y1="298" x2="305" y2="298" stroke="#E9E9E9"/>
 
-    <line x1="65" y1="300" x2="305" y2="300" stroke="#E9E9E9"/>
-    <text x="65" y="330" class="body">Understand customer patterns</text>
-    <text x="65" y="350" class="body">and create targeted segments</text>
+    <text x="65" y="329" class="body">Compare feature spaces to find</text>
+    <text x="65" y="348" class="body">the clearest shopper clusters.</text>
 
-    <g transform="translate(66 382)">
+    <g transform="translate(65 382)">
       <circle cx="10" cy="10" r="9" fill="#FFF0E3"/>
       <path d="M6 10h8M10 6v8" stroke="#F07824" stroke-width="2" stroke-linecap="round"/>
-      <text x="28" y="14" font-size="11" fill="#777D83">Customer Segmentation</text>
+      <text x="28" y="14" font-size="11" fill="#777D83">Standardised Features</text>
     </g>
   </g>
 
-  <!-- PROBLEM CARD -->
+  <!-- 2D EXPERIMENT CARD -->
   <g>
-    <rect x="375" y="48" width="385" height="404" rx="22" fill="#FFFFFF" filter="url(#shadow)"/>
-    <text x="405" y="88" class="heading" font-size="19">The Business Problem</text>
-    <text x="405" y="111" class="sub">One approach does not fit every shopper</text>
+    <rect x="375" y="48" width="350" height="404" rx="22" fill="#FFFFFF" filter="url(#shadow)"/>
+    <text x="402" y="88" class="heading">Experiment A — 2D</text>
+    <text x="402" y="110" class="sub">Annual Income + Spending Score</text>
 
-    <!-- One-size-fits-all -->
-    <rect x="405" y="137" width="325" height="102" rx="14" fill="#F5F5F4"/>
-    <circle cx="450" cy="185" r="27" fill="#E6E7E8"/>
-    <g stroke="#454B52" stroke-width="2.5" fill="none" stroke-linecap="round">
-      <circle cx="450" cy="177" r="8"/>
-      <path d="M435 203c2-14 28-14 30 0"/>
-    </g>
-    <g fill="#A7ADB2">
-      <circle cx="510" cy="172" r="6"/><circle cx="535" cy="172" r="6"/>
-      <circle cx="560" cy="172" r="6"/><circle cx="585" cy="172" r="6"/>
-      <circle cx="610" cy="172" r="6"/>
-    </g>
-    <text x="495" y="202" font-size="13" font-weight="700" fill="#454B52">Same offers for everyone</text>
-    <text x="495" y="220" font-size="11" fill="#888E93">Wasted promotion budget</text>
+    <rect x="402" y="130" width="296" height="192" rx="13" fill="#F8F8F7"/>
 
-    <!-- Arrow -->
-    <path d="M565 247v22m-7-7 7 7 7-7" stroke="#F07824" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Plot axes -->
+    <path d="M440 155V285H672" fill="none" stroke="#AEB3B7" stroke-width="1.3"/>
+    <path d="M440 185H672M440 225H672M490 155V285M550 155V285M610 155V285" stroke="#E5E6E6" stroke-width="1" stroke-dasharray="3 4"/>
 
-    <!-- Targeted marketing -->
-    <rect x="405" y="282" width="325" height="132" rx="14" fill="#FFF4EA"/>
-    <text x="425" y="310" font-size="13" font-weight="700" fill="#F07824">TARGETED MARKETING</text>
+    <text x="554" y="310" text-anchor="middle" font-size="9" fill="#888E93">Annual Income</text>
+    <text x="416" y="220" transform="rotate(-90 416 220)" text-anchor="middle" font-size="9" fill="#888E93">Spending Score</text>
+
+    <!-- Distinct clusters -->
     <g class="float">
-      <circle cx="450" cy="355" r="19" fill="#F07824"/>
-      <circle cx="450" cy="349" r="6" fill="#FFFFFF"/>
-      <path d="M438 368c2-12 22-12 24 0" fill="#FFFFFF"/>
+      <g fill="#F07824">
+        <circle cx="475" cy="178" r="5"/><circle cx="488" cy="190" r="5"/>
+        <circle cx="502" cy="172" r="5"/><circle cx="515" cy="185" r="5"/>
+        <circle cx="493" cy="205" r="5"/><circle cx="524" cy="202" r="5"/>
+      </g>
     </g>
     <g class="float2">
-      <circle cx="510" cy="355" r="19" fill="#454B52"/>
-      <circle cx="510" cy="349" r="6" fill="#FFFFFF"/>
-      <path d="M498 368c2-12 22-12 24 0" fill="#FFFFFF"/>
+      <g fill="#454B52">
+        <circle cx="580" cy="248" r="5"/><circle cx="594" cy="258" r="5"/>
+        <circle cx="610" cy="242" r="5"/><circle cx="624" cy="260" r="5"/>
+        <circle cx="641" cy="246" r="5"/><circle cx="604" cy="271" r="5"/>
+      </g>
     </g>
-    <g class="float">
-      <circle cx="570" cy="355" r="19" fill="#FFB45F"/>
-      <circle cx="570" cy="349" r="6" fill="#FFFFFF"/>
-      <path d="M558 368c2-12 22-12 24 0" fill="#FFFFFF"/>
+    <g fill="#FFB45F">
+      <circle cx="575" cy="178" r="5"/><circle cx="590" cy="190" r="5"/>
+      <circle cx="610" cy="174" r="5"/><circle cx="627" cy="187" r="5"/>
     </g>
-    <text x="610" y="350" font-size="12" font-weight="700" fill="#454B52">Customer groups</text>
-    <text x="610" y="369" font-size="11" fill="#777D83">Relevant offers</text>
-    <text x="610" y="386" font-size="11" fill="#777D83">Better engagement</text>
+
+    <rect x="402" y="339" width="296" height="83" rx="12" fill="#FFF2E7"/>
+    <text x="420" y="363" font-size="11" font-weight="700" fill="#F07824">SILHOUETTE SCORE</text>
+    <text x="420" y="402" font-size="31" font-weight="700" fill="#F07824">0.555</text>
+    <text x="535" y="391" font-size="11" font-weight="700" fill="#454B52">Clearer clusters</text>
+    <text x="535" y="407" font-size="10" fill="#777D83">Visually separable groups</text>
   </g>
 
-  <!-- CENTER ANIMATED SEGMENTATION GRAPHIC -->
+  <!-- CENTER COMPARISON ANIMATION -->
   <g transform="translate(900 245)">
     <circle r="115" fill="#FFF0E3" opacity=".55"/>
     <circle r="91" fill="none" stroke="#F07824" stroke-width="1.5" opacity=".45" class="spin dash"/>
     <circle r="72" fill="none" stroke="#FFB45F" stroke-width="2" opacity=".8" class="spin2"/>
     <circle r="54" fill="#FFFFFF" stroke="#F07824" stroke-width="2" class="pulse"/>
 
-    <!-- Center people icon -->
-    <g fill="#F07824">
-      <circle cx="0" cy="-13" r="12"/>
-      <path d="M-22 23c2-24 42-24 44 0z"/>
+    <!-- Dimensional cube -->
+    <g fill="none" stroke="#F07824" stroke-width="3" stroke-linejoin="round">
+      <path d="M0-28L27-13V17L0 32L-27 17V-13Z"/>
+      <path d="M0-28V2L27 17M0 2L-27 17M-27-13L0 2L27-13"/>
     </g>
     <g fill="#454B52">
-      <circle cx="-37" cy="-35" r="8"/>
-      <path d="M-50-16c1-13 25-13 26 0z"/>
-      <circle cx="37" cy="-35" r="8"/>
-      <path d="M24-16c1-13 25-13 26 0z"/>
-    </g>
-    <g fill="#FFB45F">
-      <circle cx="-37" cy="38" r="8"/>
-      <path d="M-50 57c1-13 25-13 26 0z"/>
-      <circle cx="37" cy="38" r="8"/>
-      <path d="M24 57c1-13 25-13 26 0z"/>
+      <circle cx="0" cy="-28" r="4"/>
+      <circle cx="27" cy="-13" r="4"/>
+      <circle cx="-27" cy="-13" r="4"/>
+      <circle cx="0" cy="2" r="4"/>
     </g>
 
-    <!-- Orbiting dots -->
+    <!-- Orbiting points -->
     <circle cx="0" cy="-91" r="6" fill="#F07824" class="pulse"/>
     <circle cx="91" cy="0" r="5" fill="#454B52" class="pulse"/>
     <circle cx="0" cy="91" r="6" fill="#FFB45F" class="pulse"/>
     <circle cx="-91" cy="0" r="5" fill="#F07824" class="pulse"/>
 
-    <text x="0" y="145" text-anchor="middle" font-size="14" font-weight="700" fill="#454B52">SHOPPER SEGMENTATION</text>
-    <text x="0" y="166" text-anchor="middle" font-size="11" fill="#888E93">Discover distinct customer groups</text>
+    <text x="0" y="145" text-anchor="middle" font-size="14" font-weight="700" fill="#454B52">FEATURE COMPARISON</text>
+    <text x="0" y="166" text-anchor="middle" font-size="11" fill="#888E93">Finding the strongest data structure</text>
   </g>
 
-  <!-- RIGHT DATASET CARD -->
+  <!-- MULTI-DIMENSIONAL EXPERIMENT CARD -->
   <g>
     <rect x="1080" y="48" width="485" height="404" rx="22" fill="#FFFFFF" filter="url(#shadow)"/>
-    <text x="1110" y="88" class="heading" font-size="19">Dataset Overview</text>
-    <text x="1110" y="111" class="sub">Mall customer information</text>
-
-    <!-- File label -->
-    <rect x="1110" y="132" width="425" height="53" rx="11" fill="#FFF1E5"/>
-    <rect x="1127" y="145" width="27" height="27" rx="6" fill="#F07824"/>
-    <path d="M1134 151h13M1134 156h13M1134 161h9" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round"/>
-    <text x="1167" y="154" font-size="13" font-weight="700" fill="#454B52">MALL_CUSTOMERS.CSV</text>
-    <text x="1167" y="170" font-size="10" fill="#888E93">Customer dataset</text>
-
-    <!-- Stats -->
-    <rect x="1110" y="201" width="200" height="72" rx="12" fill="#F7F7F6"/>
-    <text x="1130" y="231" font-size="25" font-weight="700" fill="#F07824">200</text>
-    <text x="1130" y="252" class="body">Customers</text>
-
-    <rect x="1325" y="201" width="210" height="72" rx="12" fill="#F7F7F6"/>
-    <text x="1345" y="231" font-size="25" font-weight="700" fill="#454B52">5</text>
-    <text x="1345" y="252" class="body">Total Columns</text>
+    <text x="1110" y="88" class="heading">Experiment B — 5D*</text>
+    <text x="1110" y="110" class="sub">4 features used in the notebook</text>
 
     <!-- Features -->
-    <text x="1110" y="304" class="label">AVAILABLE ATTRIBUTES</text>
+    <text x="1110" y="145" class="label">FEATURES INCLUDED</text>
+
     <g font-size="11" fill="#454B52">
-      <rect x="1110" y="317" width="125" height="29" rx="8" fill="#F4F4F3"/>
-      <text x="1123" y="336">Gender</text>
-      <rect x="1245" y="317" width="125" height="29" rx="8" fill="#F4F4F3"/>
-      <text x="1258" y="336">Age</text>
-      <rect x="1380" y="317" width="155" height="29" rx="8" fill="#F4F4F3"/>
-      <text x="1393" y="336">Annual Income</text>
-      <rect x="1110" y="355" width="190" height="29" rx="8" fill="#F4F4F3"/>
-      <text x="1123" y="374">Spending Score (1-100)</text>
-      <rect x="1310" y="355" width="225" height="29" rx="8" fill="#F4F4F3"/>
-      <text x="1323" y="374">CustomerID (Identifier)</text>
+      <rect x="1110" y="158" width="190" height="34" rx="8" fill="#F4F4F3"/>
+      <circle cx="1128" cy="175" r="5" fill="#F07824"/>
+      <text x="1142" y="179">Age</text>
+
+      <rect x="1310" y="158" width="225" height="34" rx="8" fill="#F4F4F3"/>
+      <circle cx="1328" cy="175" r="5" fill="#F07824"/>
+      <text x="1342" y="179">Annual Income</text>
+
+      <rect x="1110" y="201" width="190" height="34" rx="8" fill="#F4F4F3"/>
+      <circle cx="1128" cy="218" r="5" fill="#F07824"/>
+      <text x="1142" y="222">Spending Score</text>
+
+      <rect x="1310" y="201" width="225" height="34" rx="8" fill="#F4F4F3"/>
+      <circle cx="1328" cy="218" r="5" fill="#F07824"/>
+      <text x="1342" y="222">Encoded Gender</text>
     </g>
 
-    <!-- Data quality -->
-    <circle cx="1120" cy="414" r="7" fill="#37A878"/>
-    <path d="M1116 414l3 3 5-6" stroke="#FFFFFF" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-    <text x="1136" y="418" font-size="11" font-weight="700" fill="#454B52">No Missing Values</text>
-    <text x="1310" y="418" font-size="10" fill="#888E93">4 shopper attributes used</text>
+    <!-- Score comparison -->
+    <text x="1110" y="272" class="label">SILHOUETTE COMPARISON</text>
+
+    <text x="1110" y="300" font-size="11" fill="#454B52">2D Feature Set</text>
+    <rect x="1220" y="286" width="235" height="15" rx="7" fill="#ECEDEE"/>
+    <rect x="1220" y="286" width="213" height="15" rx="7" fill="#F07824" class="grow"/>
+    <text x="1467" y="299" font-size="12" font-weight="700" fill="#F07824">0.555</text>
+
+    <text x="1110" y="332" font-size="11" fill="#454B52">Multi-dimensional</text>
+    <rect x="1220" y="318" width="235" height="15" rx="7" fill="#ECEDEE"/>
+    <rect x="1220" y="318" width="120" height="15" rx="7" fill="#454B52" class="grow"/>
+    <text x="1467" y="331" font-size="12" font-weight="700" fill="#454B52">0.314</text>
+
+    <!-- Insight -->
+    <rect x="1110" y="353" width="425" height="69" rx="12" fill="#FFF2E7"/>
+    <circle cx="1132" cy="376" r="10" fill="#F07824" class="pulse"/>
+    <path d="M1128 376l3 3 5-7" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="1150" y="378" font-size="12" font-weight="700" fill="#454B52">2D selected for final model</text>
+    <text x="1150" y="397" font-size="10" fill="#777D83">Age &amp; Gender retained for profiling only</text>
+    <text x="1150" y="412" font-size="9" fill="#999DA1">*Notebook label: 5D; four features listed</text>
   </g>
 
-  <!-- Animated connector dots -->
+  <!-- Animated connectors -->
+  <path d="M730 245H785M1015 245H1060" stroke="#F07824" stroke-width="1.5" stroke-dasharray="5 5" fill="none" class="dash"/>
   <g fill="#F07824">
-    <circle cx="770" cy="245" r="4" class="pulse"/>
-    <circle cx="1020" cy="245" r="4" class="pulse"/>
+    <circle cx="755" cy="245" r="4" class="pulse"/>
+    <circle cx="1040" cy="245" r="4" class="pulse"/>
   </g>
-  <path d="M760 245h25M1015 245h25" stroke="#F07824" stroke-width="1.5" stroke-dasharray="4 5" opacity=".5" class="dash"/>
 </svg>
