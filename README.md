@@ -1,4 +1,4 @@
-<img width="1600" height="500" alt="pic" src="https://github.com/user-attachments/assets/ee3eb55c-d0c6-4eeb-8a9f-0de7756c21a3" />#  🛍️ Mall Shopper Profiling
+#  🛍️ Mall Shopper Profiling
 
 <img width="1600" height="500" alt="pic" src="https://github.com/user-attachments/assets/3a68b68d-a94b-495a-b921-f70d4fe2ecf3" />
 
@@ -32,14 +32,24 @@ The work covers EDA, feature engineering, scaling and feature selection (2D vs 4
 
 ## 🛠 Tools Used
 
-![Python](https://img.shields.io/badge/Python-0f766e?style=flat-square&logo=python&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-9f1239?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-d4a017?style=flat-square&logo=numpy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-0f766e?style=flat-square)
-![Seaborn](https://img.shields.io/badge/Seaborn-9f1239?style=flat-square)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-d4a017?style=flat-square&logo=scikitlearn&logoColor=white)
-![SciPy](https://img.shields.io/badge/SciPy-0f766e?style=flat-square&logo=scipy&logoColor=white)
+<div>
+<img src="https://img.shields.io/badge/Python-6D4BC3?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Jupyter%20Notebook-9A6B2F?style=for-the-badge&logo=jupyter&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pandas-252B50?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/NumPy-3B6FC4?style=for-the-badge&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/scikit--learn-1B7F91?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
+<img src="https://img.shields.io/badge/SciPy-34488A?style=for-the-badge&logo=scipy&logoColor=white"/>
+<img src="https://img.shields.io/badge/Matplotlib-4B3A80?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/Seaborn-17566A?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/K--Means-8A5FD6?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/Hierarchical-238E9C?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/DBSCAN-B07D2E?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/PCA-4A74D9?style=for-the-badge&logoColor=white"/>  
 ![Joblib](https://img.shields.io/badge/Joblib-9f1239?style=flat-square)
+ 
+</div>
+
+
 
 ---
 
@@ -239,10 +249,9 @@ dbscan_final = DBSCAN(eps=0.4, min_samples=10, metric="euclidean")
 
 ---
 
-## 📈 Part 6: Algorithm Comparison
+## 📈 Part 6: Algorithm Comparison & Business Insights
 
-
-<img width="1600" height="500" alt="pic" src="https://github.com/user-attachments/assets/fbed91b8-f697-49d6-bed7-59488567bd69" />
+<img width="1600" height="500" alt="pic" src="https://github.com/user-attachments/assets/ffced22d-b732-4009-926d-8affe312cadc" />
 
 
 
@@ -263,7 +272,7 @@ K-Means was run with 5 different random seeds (0, 7, 21, 42, 99). The silhouette
 
 ---
 
-## 💡 Step 7: Business Insights & Recommendations
+### 💡 Business Insights & Recommendations
 
 | Segment | Customers | Recommended Marketing Action |
 |---|---|---|
@@ -277,7 +286,14 @@ K-Means was run with 5 different random seeds (0, 7, 21, 42, 99). The silhouette
 
 ---
 
-## 🚀 Step 8: Pipeline & Deployment
+## 🚀 Part 8: Pipeline & Deployment
+
+
+
+
+
+
+
 
 The final scaler and model are saved with `joblib` and can segment new shoppers.
 
