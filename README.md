@@ -1,14 +1,5 @@
-<div align="center">
+# Mall Shopper Profiling
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f766e,100:9f1239&height=200&section=header&text=Mall%20Shopper%20Profiling&fontSize=44&fontColor=ffffff&animation=fadeIn&desc=Customer%20Segmentation%20with%20K-Means%20%7C%20Hierarchical%20%7C%20DBSCAN&descSize=16&descAlignY=72" alt="Mall Shopper Profiling banner"/>
-
-![Python](https://img.shields.io/badge/Python-3.10+-0f766e?style=for-the-badge&logo=python&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-Clustering-9f1239?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-Data%20Analysis-d4a017?style=for-the-badge&logo=pandas&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-0f766e?style=for-the-badge&logo=jupyter&logoColor=white)
-![Status](https://img.shields.io/badge/Status-Completed-9f1239?style=for-the-badge)
-
-</div>
 
 ---
 
@@ -104,9 +95,6 @@ X_2d_scaled = scaler_2d.fit_transform(X_2d)
 
 ## 📐 Step 3: K-Means Clustering
 
-<div align="center">
-<img src="Visuals/kmeans_elbow_silhouette.png" width="90%" alt="Elbow and silhouette plots"/>
-</div>
 
 ### 3.1 Elbow Method & Silhouette Score
 ```python
@@ -130,9 +118,6 @@ kmeans_2d = KMeans(n_clusters=5, init="k-means++", n_init=20, max_iter=500, rand
 df["KMeans_Cluster"] = kmeans_2d.fit_predict(X_2d_scaled)
 ```
 
-<div align="center">
-<img src="Visuals/kmeans_segments.png" width="75%" alt="K-Means segments"/>
-</div>
 
 ### 3.4 Cluster Profile & Retail Personas
 
@@ -150,9 +135,7 @@ df["KMeans_Cluster"] = kmeans_2d.fit_predict(X_2d_scaled)
 
 ## 🌳 Step 4: Agglomerative Hierarchical Clustering
 
-<div align="center">
-<img src="Visuals/dendrogram.png" width="85%" alt="Ward dendrogram"/>
-</div>
+
 
 ### 4.1 Dendrogram
 ```python
@@ -184,9 +167,7 @@ linkage_matrix = linkage(X_2d_scaled, method="ward")
 
 ## 🔵 Step 5: DBSCAN Clustering
 
-<div align="center">
-<img src="Visuals/dbscan_segments.png" width="75%" alt="DBSCAN clusters and noise"/>
-</div>
+
 
 ### 5.1 Parameter Tuning
 ```python
@@ -213,9 +194,7 @@ dbscan_final = DBSCAN(eps=0.4, min_samples=10, metric="euclidean")
 
 ## 📈 Step 6: Algorithm Comparison
 
-<div align="center">
-<img src="Visuals/algorithm_comparison.png" width="65%" alt="Silhouette comparison"/>
-</div>
+
 
 | Algorithm | Clusters | Silhouette ↑ | Davies-Bouldin ↓ | Calinski-Harabasz ↑ | Noise |
 |---|---|---|---|---|---|
@@ -309,7 +288,7 @@ jupyter notebook "Mall_Shopper_Profiling.ipynb"
 
 ---
 
-<div align="center">
+
 
 🙏 Thank you for exploring this project! ⭐ Star the repository if you found it helpful.
 
