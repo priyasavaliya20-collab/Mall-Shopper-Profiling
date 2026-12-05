@@ -38,6 +38,12 @@ The work covers EDA, feature engineering, scaling and feature selection (2D vs 4
 
 ---
 
+## 🎬 Project Demo
+<a href="https://drive.google.com/file/d/1ncgImj22ebcpsuq5RxC01Ynfrk4Avngk/view?usp=sharing">
+  <img src="https://img.shields.io/badge/WATCH%20DEMO-GOOGLE%20DRIVE-8A5FD6?style=for-the-badge&logo=googledrive&logoColor=white&labelColor=252B50"/>
+</a>
+
+
 ## 🧬 Step 1: Dataset Loading & Exploratory Data Analysis
 
 ### 1.1 Load & Inspect
