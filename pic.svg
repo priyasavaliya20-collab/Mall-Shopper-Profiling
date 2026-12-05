@@ -22,15 +22,14 @@
       .float2{animation:float 3.6s ease-in-out infinite reverse}
       .pulse{transform-box:fill-box;transform-origin:center;animation:pulse 2s ease-in-out infinite}
       .spin{transform-box:fill-box;transform-origin:center;animation:spin 12s linear infinite}
-      .spin2{transform-box:fill-box;transform-origin:center;animation:spin 9s linear infinite reverse}
       .dash{stroke-dasharray:7 7;animation:dash 5s linear infinite}
-      .grow{transform-box:fill-box;transform-origin:bottom;animation:grow 2s ease-in-out infinite alternate}
+      .grow{transform-box:fill-box;transform-origin:left;animation:grow 2s ease-in-out infinite alternate}
       .blink{animation:blink 1.8s ease-in-out infinite}
       @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
       @keyframes pulse{0%,100%{transform:scale(1);opacity:.8}50%{transform:scale(1.1);opacity:1}}
       @keyframes spin{to{transform:rotate(360deg)}}
       @keyframes dash{to{stroke-dashoffset:-70}}
-      @keyframes grow{from{transform:scaleY(.4)}to{transform:scaleY(1)}}
+      @keyframes grow{from{transform:scaleX(.65)}to{transform:scaleX(1)}}
       @keyframes blink{0%,100%{opacity:.3}50%{opacity:1}}
     </style>
   </defs>
@@ -40,7 +39,6 @@
   <circle cx="80" cy="65" r="95" fill="#F07824" opacity=".035"/>
   <circle cx="1510" cy="430" r="130" fill="#F07824" opacity=".035"/>
   <circle cx="800" cy="250" r="180" fill="#F07824" opacity=".018"/>
-
   <g fill="#F07824">
     <circle cx="45" cy="360" r="4" class="blink"/>
     <circle cx="155" cy="90" r="3" class="blink"/>
@@ -53,150 +51,138 @@
     <rect x="35" y="48" width="315" height="404" rx="22" fill="#FFFFFF" filter="url(#shadow)"/>
     <rect x="35" y="48" width="8" height="404" rx="4" fill="url(#orange)"/>
 
-    <text x="65" y="105" font-size="15" font-weight="700" fill="#F07824">2</text>
+    <text x="65" y="105" font-size="15" font-weight="700" fill="#F07824">3</text>
     <rect x="65" y="120" width="55" height="4" rx="2" fill="#F07824"/>
 
-    <text x="65" y="174" class="heading">Features Used:</text>
-    <text x="65" y="205" class="heading">2D vs Multi-</text>
-    <text x="65" y="235" class="heading">Dimensional</text>
+    <text x="65" y="174" class="heading">Best Algorithm</text>
+    <text x="65" y="205" class="heading">by Internal</text>
+    <text x="65" y="236" class="heading">Metrics</text>
 
-    <text x="65" y="278" font-size="14" font-weight="700" fill="#F07824">FEATURE SELECTION</text>
+    <text x="65" y="279" font-size="14" font-weight="700" fill="#F07824">MODEL EVALUATION</text>
     <line x1="65" y1="298" x2="305" y2="298" stroke="#E9E9E9"/>
 
-    <text x="65" y="329" class="body">Compare feature spaces to find</text>
-    <text x="65" y="348" class="body">the clearest shopper clusters.</text>
+    <text x="65" y="329" class="body">Compare clustering quality</text>
+    <text x="65" y="348" class="body">with business usability.</text>
 
     <g transform="translate(65 382)">
       <circle cx="10" cy="10" r="9" fill="#FFF0E3"/>
-      <path d="M6 10h8M10 6v8" stroke="#F07824" stroke-width="2" stroke-linecap="round"/>
-      <text x="28" y="14" font-size="11" fill="#777D83">Standardised Features</text>
+      <path d="M6 10l3 3 6-7" stroke="#F07824" stroke-width="2" fill="none" stroke-linecap="round"/>
+      <text x="28" y="14" font-size="11" fill="#777D83">K-Means Selected</text>
     </g>
   </g>
 
-  <!-- 2D EXPERIMENT CARD -->
+  <!-- ALGORITHM METRICS CARD -->
   <g>
-    <rect x="375" y="48" width="350" height="404" rx="22" fill="#FFFFFF" filter="url(#shadow)"/>
-    <text x="402" y="88" class="heading">Experiment A — 2D</text>
-    <text x="402" y="110" class="sub">Annual Income + Spending Score</text>
+    <rect x="375" y="48" width="385" height="404" rx="22" fill="#FFFFFF" filter="url(#shadow)"/>
+    <text x="400" y="87" class="heading">Algorithm Comparison</text>
+    <text x="400" y="109" class="sub">Internal clustering evaluation</text>
 
-    <rect x="402" y="130" width="296" height="192" rx="13" fill="#F8F8F7"/>
-
-    <!-- Plot axes -->
-    <path d="M440 155V285H672" fill="none" stroke="#AEB3B7" stroke-width="1.3"/>
-    <path d="M440 185H672M440 225H672M490 155V285M550 155V285M610 155V285" stroke="#E5E6E6" stroke-width="1" stroke-dasharray="3 4"/>
-
-    <text x="554" y="310" text-anchor="middle" font-size="9" fill="#888E93">Annual Income</text>
-    <text x="416" y="220" transform="rotate(-90 416 220)" text-anchor="middle" font-size="9" fill="#888E93">Spending Score</text>
-
-    <!-- Distinct clusters -->
-    <g class="float">
-      <g fill="#F07824">
-        <circle cx="475" cy="178" r="5"/><circle cx="488" cy="190" r="5"/>
-        <circle cx="502" cy="172" r="5"/><circle cx="515" cy="185" r="5"/>
-        <circle cx="493" cy="205" r="5"/><circle cx="524" cy="202" r="5"/>
-      </g>
-    </g>
-    <g class="float2">
-      <g fill="#454B52">
-        <circle cx="580" cy="248" r="5"/><circle cx="594" cy="258" r="5"/>
-        <circle cx="610" cy="242" r="5"/><circle cx="624" cy="260" r="5"/>
-        <circle cx="641" cy="246" r="5"/><circle cx="604" cy="271" r="5"/>
-      </g>
-    </g>
-    <g fill="#FFB45F">
-      <circle cx="575" cy="178" r="5"/><circle cx="590" cy="190" r="5"/>
-      <circle cx="610" cy="174" r="5"/><circle cx="627" cy="187" r="5"/>
+    <!-- Table header -->
+    <rect x="395" y="128" width="345" height="35" rx="8" fill="#454B52"/>
+    <g font-size="10" font-weight="700" fill="#FFFFFF">
+      <text x="407" y="150">ALGORITHM</text>
+      <text x="548" y="150">SIL.</text>
+      <text x="607" y="150">DBI</text>
+      <text x="672" y="150">CH</text>
     </g>
 
-    <rect x="402" y="339" width="296" height="83" rx="12" fill="#FFF2E7"/>
-    <text x="420" y="363" font-size="11" font-weight="700" fill="#F07824">SILHOUETTE SCORE</text>
-    <text x="420" y="402" font-size="31" font-weight="700" fill="#F07824">0.555</text>
-    <text x="535" y="391" font-size="11" font-weight="700" fill="#454B52">Clearer clusters</text>
-    <text x="535" y="407" font-size="10" fill="#777D83">Visually separable groups</text>
+    <!-- Kmeans -->
+    <rect x="395" y="171" width="345" height="57" rx="9" fill="#FFF2E7"/>
+    <text x="407" y="194" font-size="12" font-weight="700" fill="#F07824">K-Means</text>
+    <text x="407" y="211" font-size="9" fill="#888E93">5 clusters</text>
+    <text x="548" y="201" font-size="12" font-weight="700" fill="#F07824">0.555</text>
+    <text x="607" y="201" font-size="12" fill="#454B52">0.572</text>
+    <text x="672" y="201" font-size="12" fill="#454B52">248.6</text>
+
+    <!-- Hierarchical -->
+    <rect x="395" y="236" width="345" height="57" rx="9" fill="#F6F6F5"/>
+    <text x="407" y="259" font-size="12" font-weight="700" fill="#454B52">Hierarchical</text>
+    <text x="407" y="276" font-size="9" fill="#888E93">Ward · 5 clusters</text>
+    <text x="548" y="266" font-size="12" fill="#454B52">0.554</text>
+    <text x="607" y="266" font-size="12" fill="#454B52">0.578</text>
+    <text x="672" y="266" font-size="12" fill="#454B52">244.4</text>
+
+    <!-- DBSCAN -->
+    <rect x="395" y="301" width="345" height="57" rx="9" fill="#F6F6F5"/>
+    <text x="407" y="324" font-size="12" font-weight="700" fill="#454B52">DBSCAN</text>
+    <text x="407" y="341" font-size="9" fill="#888E93">4 clusters</text>
+    <text x="548" y="331" font-size="12" font-weight="700" fill="#F07824">0.597</text>
+    <text x="607" y="331" font-size="12" font-weight="700" fill="#F07824">0.473</text>
+    <text x="672" y="331" font-size="12" font-weight="700" fill="#F07824">263.6</text>
+
+    <text x="400" y="383" font-size="10" fill="#777D83">Noise: K-Means 0%  |  Ward 0%  |  DBSCAN 25.5%</text>
+    <rect x="395" y="397" width="345" height="30" rx="8" fill="#FFF2E7"/>
+    <text x="567" y="417" text-anchor="middle" font-size="11" font-weight="700" fill="#F07824">DBSCAN leads on all three metrics</text>
   </g>
 
-  <!-- CENTER COMPARISON ANIMATION -->
+  <!-- CENTER DECISION VISUAL -->
   <g transform="translate(900 245)">
     <circle r="115" fill="#FFF0E3" opacity=".55"/>
     <circle r="91" fill="none" stroke="#F07824" stroke-width="1.5" opacity=".45" class="spin dash"/>
-    <circle r="72" fill="none" stroke="#FFB45F" stroke-width="2" opacity=".8" class="spin2"/>
+    <circle r="72" fill="none" stroke="#FFB45F" stroke-width="2" opacity=".8"/>
     <circle r="54" fill="#FFFFFF" stroke="#F07824" stroke-width="2" class="pulse"/>
 
-    <!-- Dimensional cube -->
-    <g fill="none" stroke="#F07824" stroke-width="3" stroke-linejoin="round">
-      <path d="M0-28L27-13V17L0 32L-27 17V-13Z"/>
-      <path d="M0-28V2L27 17M0 2L-27 17M-27-13L0 2L27-13"/>
+    <!-- Trophy -->
+    <g fill="none" stroke="#F07824" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M-19-27H19V-10C19 10 9 20 0 20S-19 10-19-10Z" fill="#FFF2E7"/>
+      <path d="M-19-19H-30V-10C-30 2-22 7-14 7M19-19H30V-10C30 2 22 7 14 7"/>
+      <path d="M0 20V33M-14 34H14"/>
     </g>
-    <g fill="#454B52">
-      <circle cx="0" cy="-28" r="4"/>
-      <circle cx="27" cy="-13" r="4"/>
-      <circle cx="-27" cy="-13" r="4"/>
-      <circle cx="0" cy="2" r="4"/>
-    </g>
+    <path d="M0-18l4 8 9 1-7 6 2 9-8-5-8 5 2-9-7-6 9-1z" fill="#FFB45F"/>
 
-    <!-- Orbiting points -->
     <circle cx="0" cy="-91" r="6" fill="#F07824" class="pulse"/>
     <circle cx="91" cy="0" r="5" fill="#454B52" class="pulse"/>
     <circle cx="0" cy="91" r="6" fill="#FFB45F" class="pulse"/>
     <circle cx="-91" cy="0" r="5" fill="#F07824" class="pulse"/>
 
-    <text x="0" y="145" text-anchor="middle" font-size="14" font-weight="700" fill="#454B52">FEATURE COMPARISON</text>
-    <text x="0" y="166" text-anchor="middle" font-size="11" fill="#888E93">Finding the strongest data structure</text>
+    <text x="0" y="145" text-anchor="middle" font-size="14" font-weight="700" fill="#454B52">BUSINESS DECISION</text>
+    <text x="0" y="166" text-anchor="middle" font-size="11" fill="#888E93">Metrics + practical usability</text>
   </g>
 
-  <!-- MULTI-DIMENSIONAL EXPERIMENT CARD -->
+  <!-- RIGHT BUSINESS INSIGHTS -->
   <g>
     <rect x="1080" y="48" width="485" height="404" rx="22" fill="#FFFFFF" filter="url(#shadow)"/>
-    <text x="1110" y="88" class="heading">Experiment B — 5D*</text>
-    <text x="1110" y="110" class="sub">4 features used in the notebook</text>
+    <text x="1110" y="87" class="heading">Why K-Means?</text>
+    <text x="1110" y="109" class="sub">Best practical choice for deployment</text>
 
-    <!-- Features -->
-    <text x="1110" y="145" class="label">FEATURES INCLUDED</text>
+    <!-- DBSCAN warning -->
+    <rect x="1110" y="130" width="425" height="84" rx="12" fill="#FFF2E7"/>
+    <text x="1130" y="155" font-size="12" font-weight="700" fill="#F07824">DBSCAN BUSINESS LIMITATION</text>
+    <text x="1130" y="190" font-size="27" font-weight="700" fill="#F07824">25.5%</text>
+    <text x="1235" y="179" font-size="11" font-weight="700" fill="#454B52">51 of 200 shoppers</text>
+    <text x="1235" y="197" font-size="10" fill="#777D83">classified as noise</text>
 
-    <g font-size="11" fill="#454B52">
-      <rect x="1110" y="158" width="190" height="34" rx="8" fill="#F4F4F3"/>
-      <circle cx="1128" cy="175" r="5" fill="#F07824"/>
-      <text x="1142" y="179">Age</text>
+    <!-- noise bar -->
+    <rect x="1130" y="222" width="385" height="10" rx="5" fill="#ECEDEE"/>
+    <rect x="1130" y="222" width="98" height="10" rx="5" fill="#F07824" class="grow"/>
 
-      <rect x="1310" y="158" width="225" height="34" rx="8" fill="#F4F4F3"/>
-      <circle cx="1328" cy="175" r="5" fill="#F07824"/>
-      <text x="1342" y="179">Annual Income</text>
+    <!-- Practical reasons -->
+    <text x="1110" y="264" class="label">PRACTICAL ADVANTAGES</text>
+    <g>
+      <circle cx="1122" cy="289" r="9" fill="#FFF0E3"/>
+      <path d="M1118 289l3 3 5-6" stroke="#F07824" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+      <text x="1142" y="293" font-size="11" fill="#454B52">98% agreement with Hierarchical</text>
 
-      <rect x="1110" y="201" width="190" height="34" rx="8" fill="#F4F4F3"/>
-      <circle cx="1128" cy="218" r="5" fill="#F07824"/>
-      <text x="1142" y="222">Spending Score</text>
+      <circle cx="1122" cy="320" r="9" fill="#FFF0E3"/>
+      <path d="M1118 320l3 3 5-6" stroke="#F07824" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+      <text x="1142" y="324" font-size="11" fill="#454B52">Full 5-segment customer coverage</text>
 
-      <rect x="1310" y="201" width="225" height="34" rx="8" fill="#F4F4F3"/>
-      <circle cx="1328" cy="218" r="5" fill="#F07824"/>
-      <text x="1342" y="222">Encoded Gender</text>
+      <circle cx="1122" cy="351" r="9" fill="#FFF0E3"/>
+      <path d="M1118 351l3 3 5-6" stroke="#F07824" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+      <text x="1142" y="355" font-size="11" fill="#454B52">Stable across five random seeds</text>
     </g>
 
-    <!-- Score comparison -->
-    <text x="1110" y="272" class="label">SILHOUETTE COMPARISON</text>
-
-    <text x="1110" y="300" font-size="11" fill="#454B52">2D Feature Set</text>
-    <rect x="1220" y="286" width="235" height="15" rx="7" fill="#ECEDEE"/>
-    <rect x="1220" y="286" width="213" height="15" rx="7" fill="#F07824" class="grow"/>
-    <text x="1467" y="299" font-size="12" font-weight="700" fill="#F07824">0.555</text>
-
-    <text x="1110" y="332" font-size="11" fill="#454B52">Multi-dimensional</text>
-    <rect x="1220" y="318" width="235" height="15" rx="7" fill="#ECEDEE"/>
-    <rect x="1220" y="318" width="120" height="15" rx="7" fill="#454B52" class="grow"/>
-    <text x="1467" y="331" font-size="12" font-weight="700" fill="#454B52">0.314</text>
-
-    <!-- Insight -->
-    <rect x="1110" y="353" width="425" height="69" rx="12" fill="#FFF2E7"/>
-    <circle cx="1132" cy="376" r="10" fill="#F07824" class="pulse"/>
-    <path d="M1128 376l3 3 5-7" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
-    <text x="1150" y="378" font-size="12" font-weight="700" fill="#454B52">2D selected for final model</text>
-    <text x="1150" y="397" font-size="10" fill="#777D83">Age &amp; Gender retained for profiling only</text>
-    <text x="1150" y="412" font-size="9" fill="#999DA1">*Notebook label: 5D; four features listed</text>
+    <!-- Deployment output -->
+    <rect x="1110" y="376" width="425" height="51" rx="10" fill="#454B52"/>
+    <circle cx="1133" cy="401" r="8" fill="#FFB45F" class="pulse"/>
+    <text x="1150" y="398" font-size="11" font-weight="700" fill="#FFFFFF">SELECTED: K-MEANS</text>
+    <text x="1150" y="415" font-size="9" fill="#D9DADD">mall_segmentation_model.pkl + mall_scaler.pkl</text>
   </g>
 
-  <!-- Animated connectors -->
-  <path d="M730 245H785M1015 245H1060" stroke="#F07824" stroke-width="1.5" stroke-dasharray="5 5" fill="none" class="dash"/>
+  <!-- CONNECTORS -->
+  <path d="M760 245H785M1015 245H1060" stroke="#F07824" stroke-width="1.5" stroke-dasharray="5 5" fill="none" class="dash"/>
   <g fill="#F07824">
-    <circle cx="755" cy="245" r="4" class="pulse"/>
+    <circle cx="775" cy="245" r="4" class="pulse"/>
     <circle cx="1040" cy="245" r="4" class="pulse"/>
   </g>
 </svg>
