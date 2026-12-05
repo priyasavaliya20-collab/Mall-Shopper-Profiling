@@ -1,4 +1,4 @@
-#  🛍️ Mall Shopper Profiling
+<img width="1600" height="500" alt="pic" src="https://github.com/user-attachments/assets/ee3eb55c-d0c6-4eeb-8a9f-0de7756c21a3" />#  🛍️ Mall Shopper Profiling
 
 <img width="1600" height="500" alt="pic" src="https://github.com/user-attachments/assets/3a68b68d-a94b-495a-b921-f70d4fe2ecf3" />
 
@@ -85,6 +85,14 @@ df = pd.read_csv("Mall_Customers.csv")      # (200, 5)
 
 ## 🔧 Part 2 : Feature Engineering & Preprocessing
 
+
+<img width="1600" height="500" alt="pic" src="https://github.com/user-attachments/assets/e98afc03-381d-46bf-9826-4ed4f152b31a" />
+
+
+
+
+
+
 ### 2.1 Encode Gender
 ```python
 df["Gender_enc"] = df["Gender"].map({"Female": 0, "Male": 1})
@@ -114,7 +122,13 @@ X_2d_scaled = scaler_2d.fit_transform(X_2d)
 
 ---
 
-## 📐 Step 3: K-Means Clustering
+## 📐 Part 3: K-Means Clustering
+
+<img width="1600" height="500" alt="pic" src="https://github.com/user-attachments/assets/936b5e66-86cc-47e7-b70c-95ecd5a627a6" />
+
+
+
+
 
 
 ### 3.1 Elbow Method & Silhouette Score
@@ -154,7 +168,13 @@ df["KMeans_Cluster"] = kmeans_2d.fit_predict(X_2d_scaled)
 
 ---
 
-## 🌳 Step 4: Agglomerative Hierarchical Clustering
+## 🌳 Part 4: Agglomerative Hierarchical Clustering
+
+
+<img width="1600" height="500" alt="pic" src="https://github.com/user-attachments/assets/0d213107-216f-4644-9677-0004f02888ec" />
+
+
+
 
 
 
@@ -186,7 +206,13 @@ linkage_matrix = linkage(X_2d_scaled, method="ward")
 
 ---
 
-## 🔵 Step 5: DBSCAN Clustering
+## 🔵 Part 5: DBSCAN Clustering
+
+<img width="1600" height="500" alt="pic" src="https://github.com/user-attachments/assets/2729e6a8-98f4-45d1-8559-9f87b07eb722" />
+
+
+
+
 
 
 
@@ -213,7 +239,14 @@ dbscan_final = DBSCAN(eps=0.4, min_samples=10, metric="euclidean")
 
 ---
 
-## 📈 Step 6: Algorithm Comparison
+## 📈 Part 6: Algorithm Comparison
+
+
+<img width="1600" height="500" alt="pic" src="https://github.com/user-attachments/assets/fbed91b8-f697-49d6-bed7-59488567bd69" />
+
+
+
+
 
 
 
