@@ -13,32 +13,37 @@
     <stop offset="100%" stop-color="#171B20"/>
   </linearGradient>
 
-  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#FFD29F"/>
+    <stop offset="100%" stop-color="#E98637"/>
+  </linearGradient>
+
+  <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
     <stop offset="0%" stop-color="#FFFFFF"/>
     <stop offset="100%" stop-color="#FFF7EF"/>
   </linearGradient>
 
   <radialGradient id="orangePoint">
-    <stop offset="0%" stop-color="#FFD09D"/>
-    <stop offset="55%" stop-color="#FF9C43"/>
+    <stop offset="0%" stop-color="#FFD6A9"/>
+    <stop offset="60%" stop-color="#FF9D48"/>
     <stop offset="100%" stop-color="#E96D19"/>
   </radialGradient>
 
   <radialGradient id="darkPoint">
-    <stop offset="0%" stop-color="#A1A6AC"/>
-    <stop offset="55%" stop-color="#555B62"/>
+    <stop offset="0%" stop-color="#AEB3B8"/>
+    <stop offset="60%" stop-color="#555B62"/>
     <stop offset="100%" stop-color="#20252B"/>
   </radialGradient>
 
   <radialGradient id="goldPoint">
-    <stop offset="0%" stop-color="#FFE0B9"/>
-    <stop offset="55%" stop-color="#FFB45F"/>
+    <stop offset="0%" stop-color="#FFE3C2"/>
+    <stop offset="60%" stop-color="#FFB45F"/>
     <stop offset="100%" stop-color="#D98232"/>
   </radialGradient>
 
   <filter id="shadow" x="-40%" y="-40%" width="180%" height="180%">
-    <feDropShadow dx="0" dy="6" stdDeviation="8"
-      flood-color="#30343A" flood-opacity=".13"/>
+    <feDropShadow dx="0" dy="7" stdDeviation="8"
+      flood-color="#20252B" flood-opacity=".13"/>
   </filter>
 
   <filter id="glow">
@@ -52,17 +57,21 @@
   <style>
 
     .float {
-      animation: float 3s ease-in-out infinite;
+      animation: float 3.5s ease-in-out infinite;
+    }
+
+    .float2 {
+      animation: float 4s ease-in-out infinite reverse;
     }
 
     .pulse {
       animation: pulse 1.8s ease-in-out infinite;
     }
 
-    .pointPulse {
+    .nodePulse {
       transform-box: fill-box;
       transform-origin: center;
-      animation: pointPulse 2s ease-in-out infinite;
+      animation: nodePulse 2s ease-in-out infinite;
     }
 
     .ripple {
@@ -77,33 +86,47 @@
       animation: ripple 2.5s ease-out infinite 1.2s;
     }
 
+    .branch {
+      stroke-dasharray: 200;
+      stroke-dashoffset: 200;
+      animation: drawBranch 3s ease-in-out infinite alternate;
+    }
+
+    .branch2 {
+      animation-delay: .5s;
+    }
+
+    .branch3 {
+      animation-delay: 1s;
+    }
+
+    .branch4 {
+      animation-delay: 1.5s;
+    }
+
     .orbit {
       transform-box: fill-box;
       transform-origin: center;
-      animation: rotate 10s linear infinite;
+      animation: rotate 12s linear infinite;
     }
 
-    .dash {
-      animation: dash 4s linear infinite;
-    }
-
-    .movePoint {
-      animation: movePoint 4s ease-in-out infinite alternate;
+    .movingDot {
+      animation: movingDot 4s ease-in-out infinite alternate;
     }
 
     @keyframes float {
       0%,100% { transform:translateY(0); }
-      50% { transform:translateY(-6px); }
+      50% { transform:translateY(-7px); }
     }
 
     @keyframes pulse {
-      0%,100% { opacity:.4; }
+      0%,100% { opacity:.35; }
       50% { opacity:1; }
     }
 
-    @keyframes pointPulse {
+    @keyframes nodePulse {
       0%,100% { transform:scale(1); }
-      50% { transform:scale(1.18); }
+      50% { transform:scale(1.2); }
     }
 
     @keyframes ripple {
@@ -117,332 +140,347 @@
       }
     }
 
+    @keyframes drawBranch {
+      0% { stroke-dashoffset:200; }
+      100% { stroke-dashoffset:0; }
+    }
+
     @keyframes rotate {
       to { transform:rotate(360deg); }
     }
 
-    @keyframes dash {
-      to { stroke-dashoffset:-40; }
-    }
-
-    @keyframes movePoint {
+    @keyframes movingDot {
       from { transform:translate(0,0); }
-      to { transform:translate(13px,-10px); }
+      to { transform:translate(12px,-8px); }
     }
 
   </style>
 
 </defs>
 
+
 <!-- BACKGROUND -->
 
-<rect width="1600" height="500" fill="url(#bg)"/>
+<rect width="1600" height="500" fill="url(#background)"/>
 
-<circle cx="1480" cy="65" r="140" fill="#FFF0E1" opacity=".65"/>
-<circle cx="1080" cy="450" r="110" fill="#FFF8F1"/>
+<circle cx="1480" cy="65" r="135" fill="#FFF0E1" opacity=".7"/>
+<circle cx="1080" cy="445" r="105" fill="#FFF8F1"/>
 
 <circle cx="1480" cy="65" r="105"
   fill="none" stroke="#F5D4B6" stroke-width="2" opacity=".5"/>
 
-<circle cx="75" cy="440" r="120"
-  fill="none" stroke="#F5D4B6" stroke-width="1.5" opacity=".4"/>
 
-
-<!-- LEFT TITLE SECTION -->
+<!-- LEFT TITLE -->
 
 <g transform="translate(75 0)">
 
-  <rect x="0" y="105" width="7" height="230"
+  <rect x="0" y="100" width="7" height="245"
     rx="4" fill="url(#orange)"/>
 
-  <text x="30" y="145"
+  <text x="30" y="140"
     font-family="Arial" font-size="19"
     font-weight="700" letter-spacing="2.5"
     fill="#F07824">
     MALL SHOPPING PROFILER
   </text>
 
-  <text x="30" y="225"
+  <text x="30" y="215"
     font-family="Arial" font-size="62"
     font-weight="800" fill="#20252B">
-    PART 3:
+    PART 4:
   </text>
 
-  <text x="30" y="300"
-    font-family="Arial" font-size="53"
+  <text x="30" y="280"
+    font-family="Arial" font-size="43"
     font-weight="800" fill="#20252B">
-    K-MEANS
+    Agglomerative
   </text>
 
-  <text x="30" y="365"
-    font-family="Arial" font-size="53"
+  <text x="30" y="340"
+    font-family="Arial" font-size="43"
     font-weight="800" fill="#F07824">
-    CLUSTERING
+    Hierarchical
   </text>
 
-  <rect x="32" y="395" width="490" height="3"
-    rx="2" fill="url(#orange)" opacity=".65"/>
+  <text x="30" y="400"
+    font-family="Arial" font-size="43"
+    font-weight="800" fill="#F07824">
+    Clustering
+  </text>
 
-  <text x="32" y="425"
-    font-family="Arial" font-size="14"
-    font-weight="600" letter-spacing="2"
+  <rect x="32" y="425" width="390" height="3"
+    rx="2" fill="url(#orange)" opacity=".6"/>
+
+  <text x="32" y="452"
+    font-family="Arial" font-size="13"
+    font-weight="600" letter-spacing="1.7"
     fill="#777777">
-    CUSTOMER SEGMENTATION &amp; ANALYSIS
+    MERGE • CONNECT • GROUP
   </text>
 
 </g>
 
 
-<!-- 3D CLUSTER VISUALIZATION -->
+<!-- RIGHT HIERARCHICAL CLUSTER VISUALIZATION -->
 
 <g class="float">
 
-  <!-- OUTER ORBIT -->
+  <!-- BACKGROUND ORBIT -->
 
-  <circle cx="1190" cy="225" r="205"
+  <circle cx="1190" cy="235" r="195"
     fill="#FFF2E5" opacity=".35"/>
 
-  <circle cx="1190" cy="225" r="180"
-    fill="none" stroke="#F5D5BA"
-    stroke-width="2" opacity=".65"/>
+  <circle cx="1190" cy="235" r="175"
+    fill="none" stroke="#F2D5BB"
+    stroke-width="1.5" opacity=".6"/>
 
 
-  <!-- 3D CUBE STRUCTURE -->
+  <!-- 3D GRID -->
 
-  <g fill="none" stroke="#E5C7A9"
-    stroke-width="1.5" opacity=".8">
+  <g fill="none" stroke="#EAD7C4"
+    stroke-width="1.3" opacity=".65">
 
-    <!-- Cube outer shape -->
+    <path d="M950 145 L1190 75 L1450 150 L1200 225 Z"/>
+    <path d="M950 145 V335 L1200 410 V225"/>
+    <path d="M1190 75 V265 L1450 340 V150"/>
+    <path d="M950 335 L1190 265 L1450 340"/>
 
-    <path d="M1000 145 L1190 85 L1410 145
-      L1210 210 Z"/>
+    <path d="M1015 126 V355"/>
+    <path d="M1080 107 V375"/>
+    <path d="M1260 95 V360"/>
+    <path d="M1340 118 V372"/>
 
-    <path d="M1000 145 V335 L1210 405 V210"/>
-
-    <path d="M1190 85 V275 L1410 335 V145"/>
-
-    <path d="M1000 335 L1190 275 L1410 335"/>
-
-    <!-- Vertical grid -->
-
-    <path d="M1065 125 V356"/>
-    <path d="M1130 105 V379"/>
-    <path d="M1260 105 V355"/>
-    <path d="M1335 125 V355"/>
-
-    <!-- Horizontal grid -->
-
-    <path d="M1000 208 L1210 273 L1410 205"/>
-    <path d="M1000 272 L1210 338 L1410 270"/>
-
-    <!-- Depth lines -->
-
-    <path d="M1000 145 L1210 210 L1410 145"/>
-    <path d="M1190 85 L1210 210"/>
-    <path d="M1190 275 L1210 405"/>
+    <path d="M950 208 L1200 288 L1450 220"/>
+    <path d="M950 270 L1200 350 L1450 280"/>
 
   </g>
 
 
-  <!-- 3D AXIS LABELS -->
+  <!-- HIERARCHICAL TREE SHADOW -->
 
-  <g font-family="Arial" font-size="14"
-    font-weight="700" fill="#9B7555">
+  <ellipse cx="1200" cy="408" rx="215" ry="16"
+    fill="#F1DCC8" opacity=".6"/>
 
-    <text x="1190" y="435">X1</text>
-    <text x="1415" y="350">X2</text>
-    <text x="1175" y="72">X3</text>
+
+  <!-- DENDROGRAM BRANCHES -->
+
+  <g fill="none" stroke-linecap="round"
+    stroke-linejoin="round">
+
+    <!-- Left cluster branches -->
+
+    <path d="M990 335 V285 H1040 V245"
+      stroke="#F07824" stroke-width="4"
+      class="branch"/>
+
+    <path d="M1080 350 V285 H1040 V245"
+      stroke="#F07824" stroke-width="4"
+      class="branch branch2"/>
+
+    <path d="M1040 245 V195 H1140 V165"
+      stroke="#F07824" stroke-width="5"
+      class="branch branch3"/>
+
+    <!-- Right cluster branches -->
+
+    <path d="M1250 355 V305 H1310 V255"
+      stroke="#555B62" stroke-width="4"
+      class="branch branch2"/>
+
+    <path d="M1370 335 V305 H1310 V255"
+      stroke="#555B62" stroke-width="4"
+      class="branch branch3"/>
+
+    <path d="M1310 255 V205 H1260 V165"
+      stroke="#555B62" stroke-width="5"
+      class="branch branch4"/>
+
+    <!-- Top merging branches -->
+
+    <path d="M1140 165 V115 H1260 V165"
+      stroke="url(#orange)" stroke-width="6"
+      class="branch branch4"/>
+
+    <path d="M1200 115 V75"
+      stroke="#30343A" stroke-width="5"
+      class="branch"/>
 
   </g>
 
 
-  <!-- CLUSTER 1 ORANGE -->
+  <!-- TREE LEAF CONNECTORS -->
 
-  <ellipse cx="1070" cy="192" rx="95" ry="55"
-    transform="rotate(-17 1070 192)"
-    fill="#F07824" fill-opacity=".07"
-    stroke="#F07824" stroke-width="2"
-    stroke-dasharray="7 5"/>
+  <g stroke="#F07824" stroke-width="2"
+    stroke-dasharray="4 5" fill="none">
 
-  <!-- 3D ORANGE DATA POINTS -->
+    <path d="M990 335 L990 370"/>
+    <path d="M1080 350 L1080 380"/>
+    <path d="M1250 355 L1250 380"/>
+    <path d="M1370 335 L1370 370"/>
+
+  </g>
+
+
+  <!-- DATA LEAF POINTS -->
 
   <g filter="url(#shadow)">
 
-    <circle cx="1028" cy="197" r="10" fill="url(#orangePoint)"/>
-    <circle cx="1047" cy="168" r="9" fill="url(#orangePoint)"/>
-    <circle cx="1065" cy="187" r="11" fill="url(#orangePoint)"/>
-    <circle cx="1085" cy="158" r="9" fill="url(#orangePoint)"/>
-    <circle cx="1102" cy="185" r="10" fill="url(#orangePoint)"/>
-    <circle cx="1120" cy="205" r="8" fill="url(#orangePoint)"/>
-    <circle cx="1050" cy="218" r="8" fill="url(#orangePoint)"/>
-    <circle cx="1080" cy="225" r="9" fill="url(#orangePoint)"/>
-    <circle cx="1097" cy="211" r="7" fill="url(#orangePoint)"/>
-    <circle cx="1035" cy="183" r="6" fill="url(#orangePoint)"/>
-    <circle cx="1110" cy="166" r="7" fill="url(#orangePoint)"/>
+    <circle cx="990" cy="335" r="11"
+      fill="url(#orangePoint)" class="nodePulse"/>
 
-    <circle cx="1060" cy="178" r="5"
-      fill="#FFFFFF" opacity=".8"/>
+    <circle cx="1080" cy="350" r="11"
+      fill="url(#orangePoint)" class="nodePulse"/>
 
-    <circle cx="1090" cy="153" r="4"
-      fill="#FFFFFF" opacity=".8"/>
+    <circle cx="1250" cy="355" r="11"
+      fill="url(#darkPoint)" class="nodePulse"/>
+
+    <circle cx="1370" cy="335" r="11"
+      fill="url(#darkPoint)" class="nodePulse"/>
+
+    <circle cx="1030" cy="315" r="8"
+      fill="url(#goldPoint)" class="pulse"/>
+
+    <circle cx="1295" cy="340" r="8"
+      fill="url(#goldPoint)" class="pulse"/>
 
   </g>
 
 
-  <!-- CLUSTER 2 DARK -->
-
-  <ellipse cx="1240" cy="292" rx="100" ry="53"
-    transform="rotate(-13 1240 292)"
-    fill="#30343A" fill-opacity=".06"
-    stroke="#555B62" stroke-width="2"
-    stroke-dasharray="7 5"/>
+  <!-- MID LEVEL NODES -->
 
   <g filter="url(#shadow)">
 
-    <circle cx="1189" cy="293" r="9" fill="url(#darkPoint)"/>
-    <circle cx="1210" cy="265" r="10" fill="url(#darkPoint)"/>
-    <circle cx="1232" cy="285" r="11" fill="url(#darkPoint)"/>
-    <circle cx="1254" cy="255" r="9" fill="url(#darkPoint)"/>
-    <circle cx="1275" cy="280" r="10" fill="url(#darkPoint)"/>
-    <circle cx="1298" cy="298" r="8" fill="url(#darkPoint)"/>
-    <circle cx="1212" cy="318" r="8" fill="url(#darkPoint)"/>
-    <circle cx="1243" cy="319" r="9" fill="url(#darkPoint)"/>
-    <circle cx="1270" cy="315" r="7" fill="url(#darkPoint)"/>
-    <circle cx="1300" cy="266" r="7" fill="url(#darkPoint)"/>
-
-    <circle cx="1225" cy="275" r="4"
-      fill="#FFFFFF" opacity=".7"/>
-
-    <circle cx="1260" cy="247" r="4"
-      fill="#FFFFFF" opacity=".7"/>
-
-  </g>
-
-
-  <!-- CLUSTER 3 LIGHT ORANGE -->
-
-  <ellipse cx="1320" cy="150" rx="72" ry="48"
-    transform="rotate(-17 1320 150)"
-    fill="#FFB45F" fill-opacity=".12"
-    stroke="#EAA15F" stroke-width="2"
-    stroke-dasharray="7 5"/>
-
-  <g filter="url(#shadow)">
-
-    <circle cx="1277" cy="150" r="9" fill="url(#goldPoint)"/>
-    <circle cx="1297" cy="123" r="9" fill="url(#goldPoint)"/>
-    <circle cx="1317" cy="145" r="10" fill="url(#goldPoint)"/>
-    <circle cx="1338" cy="130" r="9" fill="url(#goldPoint)"/>
-    <circle cx="1357" cy="153" r="8" fill="url(#goldPoint)"/>
-    <circle cx="1328" cy="171" r="9" fill="url(#goldPoint)"/>
-    <circle cx="1300" cy="178" r="7" fill="url(#goldPoint)"/>
-    <circle cx="1350" cy="111" r="7" fill="url(#goldPoint)"/>
-    <circle cx="1363" cy="175" r="6" fill="url(#goldPoint)"/>
-
-    <circle cx="1310" cy="136" r="4"
-      fill="#FFFFFF" opacity=".8"/>
-
-  </g>
-
-
-  <!-- ANIMATED MOVING DATA POINTS -->
-
-  <circle cx="1140" cy="230" r="8"
-    fill="url(#orangePoint)"
-    stroke="#FFFFFF" stroke-width="2"
-    class="movePoint"/>
-
-  <circle cx="1170" cy="248" r="6"
-    fill="url(#darkPoint)"
-    class="movePoint">
-    <animate attributeName="opacity"
-      values=".3;1;.3" dur="3s"
-      repeatCount="indefinite"/>
-  </circle>
-
-
-  <!-- CENTROID 1 -->
-
-  <g>
-
-    <circle cx="1070" cy="192" r="18"
+    <circle cx="1040" cy="245" r="13"
       fill="#FFFFFF" stroke="#F07824"
-      stroke-width="3"/>
+      stroke-width="4"/>
 
-    <path d="M1061 192 H1079 M1070 183 V201"
-      stroke="#F07824" stroke-width="3"
-      stroke-linecap="round"/>
+    <circle cx="1310" cy="255" r="13"
+      fill="#FFFFFF" stroke="#555B62"
+      stroke-width="4"/>
 
-    <circle cx="1070" cy="192" r="25"
+    <circle cx="1040" cy="245" r="21"
       fill="none" stroke="#F07824"
       stroke-width="2" class="ripple"/>
 
-    <circle cx="1070" cy="192" r="25"
+    <circle cx="1040" cy="245" r="21"
+      fill="none" stroke="#F07824"
+      stroke-width="2" class="ripple2"/>
+
+    <circle cx="1310" cy="255" r="21"
+      fill="none" stroke="#555B62"
+      stroke-width="2" class="ripple"/>
+
+    <circle cx="1310" cy="255" r="21"
+      fill="none" stroke="#555B62"
+      stroke-width="2" class="ripple2"/>
+
+  </g>
+
+
+  <!-- UPPER MERGE NODES -->
+
+  <g filter="url(#shadow)">
+
+    <circle cx="1140" cy="165" r="15"
+      fill="#FFFFFF" stroke="#F07824"
+      stroke-width="4"/>
+
+    <circle cx="1260" cy="165" r="15"
+      fill="#FFFFFF" stroke="#555B62"
+      stroke-width="4"/>
+
+    <circle cx="1140" cy="165" r="23"
+      fill="none" stroke="#F07824"
+      stroke-width="2" class="ripple"/>
+
+    <circle cx="1260" cy="165" r="23"
       fill="none" stroke="#F07824"
       stroke-width="2" class="ripple2"/>
 
   </g>
 
 
-  <!-- CENTROID 2 -->
+  <!-- FINAL MERGE CENTROID -->
 
-  <g>
+  <g filter="url(#shadow)">
 
-    <circle cx="1240" cy="292" r="18"
-      fill="#FFFFFF" stroke="#30343A"
-      stroke-width="3"/>
+    <circle cx="1200" cy="75" r="22"
+      fill="#FFFFFF" stroke="#F07824"
+      stroke-width="5"/>
 
-    <path d="M1231 292 H1249 M1240 283 V301"
-      stroke="#30343A" stroke-width="3"
+    <circle cx="1200" cy="75" r="10"
+      fill="url(#orange)"/>
+
+    <path d="M1193 75 H1207 M1200 68 V82"
+      stroke="#FFFFFF" stroke-width="2.5"
       stroke-linecap="round"/>
 
-    <circle cx="1240" cy="292" r="25"
-      fill="none" stroke="#30343A"
+    <circle cx="1200" cy="75" r="31"
+      fill="none" stroke="#F07824"
       stroke-width="2" class="ripple"/>
 
-    <circle cx="1240" cy="292" r="25"
-      fill="none" stroke="#30343A"
+    <circle cx="1200" cy="75" r="31"
+      fill="none" stroke="#F07824"
       stroke-width="2" class="ripple2"/>
 
   </g>
 
 
-  <!-- CENTROID 3 -->
+  <!-- FLOATING DATA POINTS -->
 
-  <g>
+  <g filter="url(#glow)">
 
-    <circle cx="1320" cy="150" r="18"
-      fill="#FFFFFF" stroke="#EAA15F"
-      stroke-width="3"/>
+    <circle cx="1010" cy="190" r="7"
+      fill="url(#orangePoint)" class="movingDot"/>
 
-    <path d="M1311 150 H1329 M1320 141 V159"
-      stroke="#EAA15F" stroke-width="3"
-      stroke-linecap="round"/>
+    <circle cx="1335" cy="205" r="7"
+      fill="url(#darkPoint)" class="movingDot"/>
 
-    <circle cx="1320" cy="150" r="25"
-      fill="none" stroke="#EAA15F"
-      stroke-width="2" class="ripple"/>
+    <circle cx="1165" cy="295" r="6"
+      fill="url(#goldPoint)" class="movingDot"/>
 
-    <circle cx="1320" cy="150" r="25"
-      fill="none" stroke="#EAA15F"
-      stroke-width="2" class="ripple2"/>
+    <circle cx="1400" cy="255" r="6"
+      fill="url(#orangePoint)" class="movingDot"/>
 
   </g>
 
 
-  <!-- ROTATING OUTER CIRCULAR ORBIT -->
+  <!-- ROTATING CIRCULAR DECORATION -->
 
   <g class="orbit">
 
-    <circle cx="1190" cy="225" r="185"
+    <circle cx="1200" cy="235" r="185"
       fill="none" stroke="#F07824"
       stroke-width="1.5"
-      stroke-dasharray="5 14" opacity=".55"/>
+      stroke-dasharray="5 15" opacity=".55"/>
 
-    <circle cx="1190" cy="40" r="5"
+    <circle cx="1200" cy="50" r="5"
       fill="#F07824" filter="url(#glow)"/>
 
   </g>
+
+
+  <!-- LABELS -->
+
+  <g font-family="Arial" font-size="12"
+    font-weight="700" fill="#8B7664">
+
+    <text x="965" y="400">DATA A</text>
+    <text x="1055" y="410">DATA B</text>
+    <text x="1225" y="410">DATA C</text>
+    <text x="1350" y="395">DATA D</text>
+
+  </g>
+
+
+  <!-- MERGE LABEL -->
+
+  <text x="1200" y="32"
+    font-family="Arial" font-size="12"
+    font-weight="700" letter-spacing="1.5"
+    text-anchor="middle" fill="#F07824">
+    FINAL MERGE
+  </text>
 
 </g>
 
@@ -451,19 +489,19 @@
 
 <g fill="#F07824">
 
-  <circle cx="850" cy="75" r="5" class="pulse"/>
-  <circle cx="970" cy="390" r="5" class="pulse"/>
-  <circle cx="1450" cy="110" r="6" class="pulse"/>
-  <circle cx="1480" cy="390" r="5" class="pulse"/>
-  <circle cx="900" cy="300" r="4" class="pulse"/>
+  <circle cx="850" cy="90" r="5" class="pulse"/>
+  <circle cx="900" cy="390" r="5" class="pulse"/>
+  <circle cx="1460" cy="110" r="6" class="pulse"/>
+  <circle cx="1480" cy="400" r="5" class="pulse"/>
+  <circle cx="930" cy="240" r="4" class="pulse"/>
 
 </g>
 
 <g fill="none" stroke="#F5C79F" stroke-width="2">
 
-  <circle cx="850" cy="75" r="14" class="pulse"/>
-  <circle cx="1450" cy="110" r="15" class="pulse"/>
-  <circle cx="1480" cy="390" r="13" class="pulse"/>
+  <circle cx="850" cy="90" r="15" class="pulse"/>
+  <circle cx="1460" cy="110" r="16" class="pulse"/>
+  <circle cx="1480" cy="400" r="14" class="pulse"/>
 
 </g>
 
