@@ -55,8 +55,9 @@ The work covers EDA, feature engineering, scaling and feature selection (2D vs 4
 ---
 
 ## 🎬 Project Demo
+
 <a href="https://drive.google.com/file/d/1ncgImj22ebcpsuq5RxC01Ynfrk4Avngk/view?usp=sharing">
-  <img src="https://img.shields.io/badge/WATCH%20DEMO-GOOGLE%20DRIVE-8A5FD6?style=for-the-badge&logo=googledrive&logoColor=white&labelColor=252B50"/>
+  <img src="https://img.shields.io/badge/WATCH%20DEMO-GOOGLE%20DRIVE-F07824?style=for-the-badge&logo=googledrive&logoColor=white&labelColor=22262E"/>
 </a>
 
 
@@ -96,7 +97,7 @@ df = pd.read_csv("Mall_Customers.csv")      # (200, 5)
 ## 🔧 Part 2 : Feature Engineering & Preprocessing
 
 
-<img width="1600" height="500" alt="pic" src="https://github.com/user-attachments/assets/e98afc03-381d-46bf-9826-4ed4f152b31a" />
+<img width="1600" height="500" alt="pic" src="https://github.com/user-attachments/assets/f6013430-3afa-4b8c-a756-43363ec0c573" />
 
 
 
