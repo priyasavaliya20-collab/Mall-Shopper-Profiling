@@ -1,3 +1,4 @@
+
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="500" viewBox="0 0 1600 500">
   <defs>
     <linearGradient id="orange" x1="0" y1="0" x2="1" y2="1">
@@ -9,111 +10,260 @@
       <stop offset="100%" stop-color="#111418"/>
     </linearGradient>
     <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
-      <feDropShadow dx="0" dy="7" stdDeviation="8" flood-color="#20252B" flood-opacity=".12"/>
+      <feDropShadow dx="0" dy="7" stdDeviation="8"
+        flood-color="#20252B" flood-opacity=".12"/>
     </filter>
     <style>
       .float { animation: float 3s ease-in-out infinite; }
       .float2 { animation: float 3.5s ease-in-out infinite reverse; }
       .pulse { animation: pulse 1.8s ease-in-out infinite; }
       .dash { animation: dash 3s linear infinite; }
-      .bar { transform-box: fill-box; transform-origin: bottom; animation: grow 1.8s ease-in-out infinite alternate; }
+      .rotate { transform-box: fill-box; transform-origin: center;
+        animation: rotate 8s linear infinite; }
+      .rotate2 { transform-box: fill-box; transform-origin: center;
+        animation: rotate 6s linear infinite reverse; }
+      .bar { transform-box: fill-box; transform-origin: bottom;
+        animation: grow 1.8s ease-in-out infinite alternate; }
       .bar2 { animation-delay: .25s; }
       .bar3 { animation-delay: .5s; }
       .bar4 { animation-delay: .75s; }
-      .dot { animation: blink 1.5s ease-in-out infinite; }
-      @keyframes float { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-7px)} }
-      @keyframes pulse { 0%,100%{opacity:.4} 50%{opacity:1} }
-      @keyframes dash { to { stroke-dashoffset:-40; } }
-      @keyframes grow { from{transform:scaleY(.55)} to{transform:scaleY(1)} }
-      @keyframes blink { 0%,100%{opacity:.25} 50%{opacity:1} }
+
+      @keyframes float {
+        0%,100% { transform:translateY(0); }
+        50% { transform:translateY(-7px); }
+      }
+      @keyframes pulse {
+        0%,100% { opacity:.4; }
+        50% { opacity:1; }
+      }
+      @keyframes dash {
+        to { stroke-dashoffset:-40; }
+      }
+      @keyframes rotate {
+        to { transform:rotate(360deg); }
+      }
+      @keyframes grow {
+        from { transform:scaleY(.55); }
+        to { transform:scaleY(1); }
+      }
     </style>
   </defs>
 
+  <!-- BACKGROUND -->
   <rect width="1600" height="500" fill="#FFFFFF"/>
   <circle cx="1480" cy="65" r="125" fill="#FFF4E9"/>
   <circle cx="1080" cy="445" r="95" fill="#FFF8F1"/>
 
   <!-- LEFT TITLE -->
   <g transform="translate(75 0)">
-    <rect x="0" y="112" width="7" height="210" rx="4" fill="url(#orange)"/>
+    <rect x="0" y="112" width="7" height="210" rx="4"
+      fill="url(#orange)"/>
 
-    <text x="30" y="145" font-family="Arial, sans-serif" font-size="19" font-weight="700" letter-spacing="2.5" fill="#F07824">MALL SHOPPING PROFILER</text>
+    <text x="30" y="145" font-family="Arial" font-size="19"
+      font-weight="700" letter-spacing="2.5" fill="#F07824">
+      MALL SHOPPING PROFILER
+    </text>
 
-    <text x="30" y="220" font-family="Arial, sans-serif" font-size="58" font-weight="800" fill="#20252B">Part 1:</text>
-    <text x="30" y="290" font-family="Arial, sans-serif" font-size="47" font-weight="800" fill="#20252B">Data Loading &amp;</text>
-    <text x="30" y="350" font-family="Arial, sans-serif" font-size="47" font-weight="800" fill="#F07824">Exploratory Data</text>
-    <text x="30" y="410" font-family="Arial, sans-serif" font-size="47" font-weight="800" fill="#F07824">Analysis</text>
+    <text x="30" y="220" font-family="Arial" font-size="58"
+      font-weight="800" fill="#20252B">Part 2:</text>
+
+    <text x="30" y="290" font-family="Arial" font-size="43"
+      font-weight="800" fill="#20252B">
+      Feature Engineering
+    </text>
+
+    <text x="30" y="350" font-family="Arial" font-size="47"
+      font-weight="800" fill="#F07824">
+      &amp; Preprocessing
+    </text>
+
+    <text x="30" y="395" font-family="Arial" font-size="15"
+      font-weight="600" letter-spacing="1.5" fill="#777777">
+      TRANSFORM • CLEAN • PREPARE
+    </text>
   </g>
 
-  <!-- DATA FILE CARD -->
+  <!-- FEATURE ENGINEERING DATA CARD -->
   <g class="float" filter="url(#shadow)">
-    <rect x="700" y="105" width="235" height="280" rx="18" fill="#FFFFFF" stroke="#E9E3DD" stroke-width="2"/>
-    <path d="M700 123 Q700 105 718 105 H917 Q935 105 935 123 V150 H700 Z" fill="url(#dark)"/>
+    <rect x="700" y="105" width="235" height="280" rx="18"
+      fill="#FFFFFF" stroke="#E9E3DD" stroke-width="2"/>
+
+    <path d="M700 123 Q700 105 718 105 H917 Q935 105 935 123
+      V150 H700 Z" fill="url(#dark)"/>
+
     <circle cx="721" cy="128" r="4" fill="#F07824"/>
     <circle cx="738" cy="128" r="4" fill="#FFFFFF" opacity=".8"/>
     <circle cx="755" cy="128" r="4" fill="#FFFFFF" opacity=".45"/>
-    <text x="820" y="133" font-family="Arial" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">CUSTOMER_DATA.CSV</text>
+
+    <text x="820" y="133" font-family="Arial" font-size="13"
+      font-weight="700" fill="#FFFFFF" text-anchor="middle">
+      FEATURE DATA
+    </text>
+
+    <!-- FEATURE ROWS -->
+    <g font-family="Arial" font-size="12" fill="#4A5057">
+      <text x="725" y="182">Age</text>
+      <text x="725" y="220">Gender</text>
+      <text x="725" y="258">Annual Income</text>
+      <text x="725" y="296">Spending Score</text>
+    </g>
 
     <g fill="#F07824">
-      <rect x="725" y="180" width="12" height="12" rx="3"/>
-      <rect x="725" y="218" width="12" height="12" rx="3"/>
-      <rect x="725" y="256" width="12" height="12" rx="3"/>
-      <rect x="725" y="294" width="12" height="12" rx="3"/>
+      <rect x="870" y="168" width="35" height="17" rx="5"/>
+      <rect x="870" y="206" width="35" height="17" rx="5"/>
+      <rect x="870" y="244" width="35" height="17" rx="5"/>
+      <rect x="870" y="282" width="35" height="17" rx="5"/>
     </g>
-    <g fill="#4A5057">
-      <rect x="750" y="182" width="135" height="7" rx="3"/>
-      <rect x="750" y="220" width="155" height="7" rx="3"/>
-      <rect x="750" y="258" width="120" height="7" rx="3"/>
-      <rect x="750" y="296" width="145" height="7" rx="3"/>
+
+    <g font-family="Arial" font-size="10" fill="#FFFFFF"
+      text-anchor="middle">
+      <text x="887" y="180">NUM</text>
+      <text x="887" y="218">CAT</text>
+      <text x="887" y="256">NUM</text>
+      <text x="887" y="294">NUM</text>
     </g>
+
     <g stroke="#E8E3DE" stroke-width="1.5">
-      <path d="M725 205 H910"/>
-      <path d="M725 243 H910"/>
-      <path d="M725 281 H910"/>
+      <path d="M725 196 H910"/>
+      <path d="M725 234 H910"/>
+      <path d="M725 272 H910"/>
     </g>
-    <rect x="725" y="330" width="185" height="10" rx="5" fill="#F1ECE7"/>
-    <rect x="725" y="330" width="185" height="10" rx="5" fill="url(#orange)">
-      <animate attributeName="width" values="20;185;20" dur="3s" repeatCount="indefinite"/>
+
+    <rect x="725" y="330" width="185" height="10" rx="5"
+      fill="#F1ECE7"/>
+
+    <rect x="725" y="330" width="185" height="10" rx="5"
+      fill="url(#orange)">
+      <animate attributeName="width" values="20;185;20"
+        dur="3s" repeatCount="indefinite"/>
     </rect>
-    <text x="817" y="365" font-family="Arial" font-size="13" font-weight="700" fill="#555B62" text-anchor="middle">LOADING DATA</text>
-    <circle cx="817" cy="375" r="4" fill="#F07824" class="pulse"/>
+
+    <text x="817" y="365" font-family="Arial" font-size="13"
+      font-weight="700" fill="#555B62" text-anchor="middle">
+      FEATURE TRANSFORMATION
+    </text>
   </g>
 
-  <!-- EDA MAGNIFIER -->
+  <!-- ANIMATED GEAR / FEATURE ENGINEERING -->
   <g class="float2" filter="url(#shadow)">
-    <circle cx="1120" cy="215" r="77" fill="#FFFFFF" stroke="#F07824" stroke-width="12"/>
-    <circle cx="1120" cy="215" r="61" fill="#FFF8F1" stroke="#F3D7BE" stroke-width="2"/>
-    <path d="M1175 270 L1235 330" stroke="#30343A" stroke-width="22" stroke-linecap="round"/>
-    <path d="M1175 270 L1235 330" stroke="url(#orange)" stroke-width="12" stroke-linecap="round"/>
+    <circle cx="1090" cy="205" r="76" fill="#FFFFFF"
+      stroke="#F3D7BE" stroke-width="2"/>
 
-    <g stroke="#D9D0C7" stroke-width="2">
-      <path d="M1080 250 H1160"/>
-      <path d="M1080 225 H1160"/>
-      <path d="M1080 200 H1160"/>
+    <!-- Rotating gear -->
+    <g class="rotate">
+      <circle cx="1090" cy="205" r="51" fill="none"
+        stroke="#F07824" stroke-width="15"
+        stroke-dasharray="17 8"/>
+
+      <circle cx="1090" cy="205" r="33" fill="#FFF4E9"
+        stroke="#30343A" stroke-width="3"/>
+
+      <path d="M1090 166 V244 M1051 205 H1129
+        M1062 177 L1118 233 M1118 177 L1062 233"
+        stroke="#F07824" stroke-width="5"
+        stroke-linecap="round"/>
     </g>
+
+    <circle cx="1090" cy="205" r="13" fill="url(#dark)"/>
+    <circle cx="1090" cy="205" r="5" fill="#FFFFFF"/>
+
+    <!-- Feature transformation nodes -->
+    <g class="pulse" fill="#F07824">
+      <circle cx="1020" cy="125" r="5"/>
+      <circle cx="1160" cy="125" r="5"/>
+      <circle cx="1020" cy="285" r="5"/>
+      <circle cx="1160" cy="285" r="5"/>
+    </g>
+
+    <path d="M1020 125 L1045 150 M1160 125 L1135 150
+      M1020 285 L1045 260 M1160 285 L1135 260"
+      stroke="#F5C79F" stroke-width="2"
+      stroke-dasharray="5 5" class="dash"/>
+
+    <text x="1090" y="305" font-family="Arial" font-size="12"
+      font-weight="700" fill="#555B62" text-anchor="middle">
+      FEATURE ENGINEERING
+    </text>
+  </g>
+
+  <!-- PREPROCESSING FUNNEL -->
+  <g class="float" filter="url(#shadow)">
+    <rect x="1180" y="105" width="85" height="280" rx="16"
+      fill="#FFFFFF" stroke="#E9E3DD" stroke-width="2"/>
+
+    <text x="1222" y="135" font-family="Arial" font-size="10"
+      font-weight="700" fill="#555B62" text-anchor="middle">
+      CLEANING
+    </text>
+
+    <!-- Funnel -->
+    <path d="M1195 165 H1250 L1238 205 H1207 Z"
+      fill="#FFE2C8" stroke="#F07824" stroke-width="2"/>
+
+    <path d="M1207 205 H1238 L1229 239 H1216 Z"
+      fill="#F9B477" stroke="#F07824" stroke-width="2"/>
+
+    <path d="M1216 239 H1229 L1225 265 H1220 Z"
+      fill="url(#orange)"/>
+
+    <!-- Animated cleaning drops -->
     <g fill="#F07824">
-      <rect x="1085" y="225" width="11" height="25" rx="3"/>
-      <rect x="1107" y="205" width="11" height="45" rx="3"/>
-      <rect x="1129" y="215" width="11" height="35" rx="3"/>
-      <rect x="1151" y="185" width="11" height="65" rx="3"/>
+      <circle cx="1208" cy="177" r="3" class="pulse"/>
+      <circle cx="1222" cy="177" r="3" class="pulse"/>
+      <circle cx="1237" cy="177" r="3" class="pulse"/>
     </g>
-    <path d="M1083 185 L1110 172 L1135 182 L1160 160" fill="none" stroke="#30343A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 5" class="dash"/>
-    <circle cx="1160" cy="160" r="5" fill="#F07824" class="pulse"/>
+
+    <path d="M1222 270 V294" stroke="#F07824"
+      stroke-width="3" stroke-dasharray="4 4" class="dash"/>
+
+    <rect x="1195" y="298" width="55" height="32" rx="8"
+      fill="#FFF4E9" stroke="#F07824" stroke-width="1.5"/>
+
+    <path d="M1207 313 L1217 322 L1238 304"
+      fill="none" stroke="#F07824" stroke-width="3"
+      stroke-linecap="round" stroke-linejoin="round"/>
+
+    <text x="1222" y="355" font-family="Arial" font-size="10"
+      font-weight="700" fill="#555B62" text-anchor="middle">
+      CLEAN DATA
+    </text>
   </g>
 
   <!-- ANALYTICS DASHBOARD -->
   <g filter="url(#shadow)">
-    <rect x="1280" y="105" width="245" height="280" rx="18" fill="#FFFFFF" stroke="#E9E3DD" stroke-width="2"/>
-    <path d="M1280 123 Q1280 105 1298 105 H1507 Q1525 105 1525 123 V155 H1280 Z" fill="url(#dark)"/>
-    <text x="1402" y="136" font-family="Arial" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle">DATA OVERVIEW</text>
+    <rect x="1280" y="105" width="245" height="280" rx="18"
+      fill="#FFFFFF" stroke="#E9E3DD" stroke-width="2"/>
 
-    <text x="1305" y="185" font-family="Arial" font-size="12" font-weight="700" fill="#555B62">CUSTOMER DISTRIBUTION</text>
+    <path d="M1280 123 Q1280 105 1298 105 H1507
+      Q1525 105 1525 123 V155 H1280 Z"
+      fill="url(#dark)"/>
+
+    <text x="1402" y="136" font-family="Arial" font-size="15"
+      font-weight="700" fill="#FFFFFF" text-anchor="middle">
+      PROCESSED DATA
+    </text>
+
+    <text x="1305" y="185" font-family="Arial" font-size="12"
+      font-weight="700" fill="#555B62">
+      DATA QUALITY OVERVIEW
+    </text>
+
     <path d="M1305 315 H1500" stroke="#E6E0DA" stroke-width="2"/>
-    <rect class="bar" x="1320" y="255" width="23" height="60" rx="4" fill="#F07824"/>
-    <rect class="bar bar2" x="1357" y="220" width="23" height="95" rx="4" fill="#30343A"/>
-    <rect class="bar bar3" x="1394" y="245" width="23" height="70" rx="4" fill="#F07824"/>
-    <rect class="bar bar4" x="1431" y="205" width="23" height="110" rx="4" fill="#30343A"/>
-    <rect x="1468" y="265" width="23" height="50" rx="4" fill="#F07824" class="pulse"/>
+
+    <rect class="bar" x="1320" y="255" width="23" height="60"
+      rx="4" fill="#F07824"/>
+
+    <rect class="bar bar2" x="1357" y="220" width="23" height="95"
+      rx="4" fill="#30343A"/>
+
+    <rect class="bar bar3" x="1394" y="245" width="23" height="70"
+      rx="4" fill="#F07824"/>
+
+    <rect class="bar bar4" x="1431" y="205" width="23" height="110"
+      rx="4" fill="#30343A"/>
+
+    <rect x="1468" y="265" width="23" height="50" rx="4"
+      fill="#F07824" class="pulse"/>
 
     <g font-family="Arial" font-size="10" fill="#777">
       <text x="1331" y="334" text-anchor="middle">A</text>
@@ -122,21 +272,28 @@
       <text x="1442" y="334" text-anchor="middle">D</text>
       <text x="1479" y="334" text-anchor="middle">E</text>
     </g>
-    <circle cx="1310" cy="360" r="5" fill="#F07824" class="dot"/>
-    <text x="1324" y="365" font-family="Arial" font-size="11" fill="#555B62">DATA INSIGHTS</text>
+
+    <circle cx="1310" cy="360" r="5" fill="#F07824" class="pulse"/>
+
+    <text x="1324" y="365" font-family="Arial" font-size="11"
+      fill="#555B62">
+      READY FOR ANALYSIS
+    </text>
   </g>
 
   <!-- FLOATING DATA DOTS -->
   <g fill="#F07824">
     <circle cx="660" cy="120" r="5" class="pulse"/>
-    <circle cx="970" cy="75" r="5" class="dot"/>
-    <circle cx="1215" cy="100" r="6" class="pulse"/>
-    <circle cx="660" cy="375" r="5" class="dot"/>
+    <circle cx="970" cy="75" r="5" class="pulse"/>
+    <circle cx="1215" cy="75" r="6" class="pulse"/>
+    <circle cx="660" cy="375" r="5" class="pulse"/>
     <circle cx="1240" cy="420" r="5" class="pulse"/>
   </g>
+
   <g fill="none" stroke="#F5C79F" stroke-width="2">
     <circle cx="660" cy="120" r="15" class="pulse"/>
-    <circle cx="1215" cy="100" r="16" class="pulse"/>
+    <circle cx="1215" cy="75" r="16" class="pulse"/>
     <circle cx="1240" cy="420" r="14" class="pulse"/>
   </g>
+
 </svg>
