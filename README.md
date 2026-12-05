@@ -364,6 +364,3 @@ jupyter notebook "Mall_Shopper_Profiling.ipynb"
 
 🙏 Thank you for exploring this project! ⭐ Star the repository if you found it helpful.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:9f1239,100:0f766e&height=100&section=footer" alt="footer"/>
-
-</div>
