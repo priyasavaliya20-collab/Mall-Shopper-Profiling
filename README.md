@@ -1,4 +1,4 @@
-<img width="2048" height="682" alt="pic" src="https://github.com/user-attachments/assets/3b201332-9cb6-4a99-a29b-e98c36851ec9" />#  🛍️ Mall Shopper Profiling
+#  🛍️ Mall Shopper Profiling
 
 <img width="1600" height="500" alt="pic" src="https://github.com/user-attachments/assets/3a68b68d-a94b-495a-b921-f70d4fe2ecf3" />
 
@@ -32,21 +32,22 @@ The work covers EDA, feature engineering, scaling and feature selection (2D vs 4
 
 ## 🛠 Tools Used
 
-<div>
-<img src="https://img.shields.io/badge/Python-6D4BC3?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Jupyter%20Notebook-9A6B2F?style=for-the-badge&logo=jupyter&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pandas-252B50?style=for-the-badge&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/NumPy-3B6FC4?style=for-the-badge&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/scikit--learn-1B7F91?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
-<img src="https://img.shields.io/badge/SciPy-34488A?style=for-the-badge&logo=scipy&logoColor=white"/>
-<img src="https://img.shields.io/badge/Matplotlib-4B3A80?style=for-the-badge&logoColor=white"/>
-<img src="https://img.shields.io/badge/Seaborn-17566A?style=for-the-badge&logoColor=white"/>
-<img src="https://img.shields.io/badge/K--Means-8A5FD6?style=for-the-badge&logoColor=white"/>
-<img src="https://img.shields.io/badge/Hierarchical-238E9C?style=for-the-badge&logoColor=white"/>
-<img src="https://img.shields.io/badge/DBSCAN-B07D2E?style=for-the-badge&logoColor=white"/>
-<img src="https://img.shields.io/badge/PCA-4A74D9?style=for-the-badge&logoColor=white"/>  
-![Joblib](https://img.shields.io/badge/Joblib-9f1239?style=flat-square)
- 
+<div align="center">
+
+<img src="https://img.shields.io/badge/Python-F07824?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Jupyter%20Notebook-22262E?style=for-the-badge&logo=jupyter&logoColor=F07824"/>
+<img src="https://img.shields.io/badge/Pandas-D9661A?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/NumPy-343740?style=for-the-badge&logo=numpy&logoColor=F07824"/>
+<img src="https://img.shields.io/badge/scikit--learn-F07824?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
+<img src="https://img.shields.io/badge/SciPy-22262E?style=for-the-badge&logo=scipy&logoColor=F07824"/>
+<img src="https://img.shields.io/badge/Matplotlib-D9661A?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/Seaborn-343740?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/K--Means-F07824?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/Hierarchical-22262E?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/DBSCAN-D9661A?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/PCA-343740?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/Joblib-F07824?style=for-the-badge&logoColor=white"/>
+
 </div>
 
 
@@ -62,8 +63,7 @@ The work covers EDA, feature engineering, scaling and feature selection (2D vs 4
 ## 🧬 Part 1 : Dataset Loading & Exploratory Data Analysis
 
 
-<img width="1600" height="500" alt="pic" src="https://github.com/user-attachments/assets/1b2d250c-fb03-450e-815e-ee7c083aa377" />
-
+<img width="1600" height="500" alt="pic" src="https://github.com/user-attachments/assets/07ba357e-0297-4795-bba2-75031480107f" />
 
 
 
