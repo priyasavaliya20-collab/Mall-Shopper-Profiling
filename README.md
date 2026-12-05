@@ -1,5 +1,10 @@
 #  🛍️ Mall Shopper Profiling
 
+<img width="1600" height="500" alt="pic" src="https://github.com/user-attachments/assets/3a68b68d-a94b-495a-b921-f70d4fe2ecf3" />
+
+
+
+
 
 ---
 
@@ -44,7 +49,17 @@ The work covers EDA, feature engineering, scaling and feature selection (2D vs 4
 </a>
 
 
-## 🧬 Step 1: Dataset Loading & Exploratory Data Analysis
+## 🧬 Part 1 : Dataset Loading & Exploratory Data Analysis
+
+
+<img width="1600" height="500" alt="pic" src="https://github.com/user-attachments/assets/1b2d250c-fb03-450e-815e-ee7c083aa377" />
+
+
+
+
+
+
+
 
 ### 1.1 Load & Inspect
 ```python
@@ -68,7 +83,7 @@ df = pd.read_csv("Mall_Customers.csv")      # (200, 5)
 
 ---
 
-## 🔧 Step 2: Feature Engineering & Preprocessing
+## 🔧 Part 2 : Feature Engineering & Preprocessing
 
 ### 2.1 Encode Gender
 ```python
