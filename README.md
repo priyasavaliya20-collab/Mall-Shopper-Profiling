@@ -1,4 +1,4 @@
-#  🛍️ Mall Shopper Profiling
+<img width="2048" height="682" alt="pic" src="https://github.com/user-attachments/assets/3b201332-9cb6-4a99-a29b-e98c36851ec9" />#  🛍️ Mall Shopper Profiling
 
 <img width="1600" height="500" alt="pic" src="https://github.com/user-attachments/assets/3a68b68d-a94b-495a-b921-f70d4fe2ecf3" />
 
@@ -286,9 +286,10 @@ K-Means was run with 5 different random seeds (0, 7, 21, 42, 99). The silhouette
 
 ---
 
-## 🚀 Part 8: Pipeline & Deployment
+## 🚀 Part 7: Pipeline & Deployment
 
 
+<img width="2048" height="682" alt="pic" src="https://github.com/user-attachments/assets/0848a9a6-9ccd-4a06-8e7d-601835e8d412" />
 
 
 
